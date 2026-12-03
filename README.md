@@ -21,3 +21,7 @@ testing steps introduced by your work.
 ## License
 
 No license has been selected yet.
+
+---
+
+This is a test line added by Claude.
